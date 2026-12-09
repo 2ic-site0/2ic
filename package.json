@@ -1,0 +1,39 @@
+{
+  "name": "2ic-sdk",
+  "version": "1.0.0",
+  "description": "Free stateless JavaScript/TypeScript SDK for 2ic.site URL shortening and Social Bio landing page generation.",
+  "main": "./2ic.js",
+  "module": "./2ic.mjs",
+  "types": "./2ic.d.ts",
+  "exports": {
+    ".": {
+      "import": "./2ic.mjs",
+      "require": "./2ic.js",
+      "types": "./2ic.d.ts"
+    }
+  },
+  "files": [
+    "2ic.js",
+    "2ic.mjs",
+    "2ic.d.ts",
+    "README.md",
+    "LICENSE",
+    "COPYRIGHT.md"
+  ],
+  "keywords": [
+    "2ic",
+    "2ic.site",
+    "url-shortener",
+    "bio-link",
+    "stateless",
+    "sdk",
+    "arabic"
+  ],
+  "homepage": "https://free.2ic.site",
+  "author": {
+    "name": "علي حاتم كريم (ابن حتومة) / Ali Hatem Kareem",
+    "email": "ali@2ic.site",
+    "url": "https://dev.2ic.site"
+  },
+  "license": "MIT"
+}
